@@ -44,6 +44,7 @@ The Module may use a combination of:
 Group 7 Module team:
 - Odde Opeyemi Samuel (GROUP LEADER)
 - Salami Benjamin Boluwatife
+- Awoniyi Nasrulahi 
 - Abibat Foladara
 - Abraham
 - Adebayo Adebimpe Latifat
